@@ -9,7 +9,7 @@
 
 | ENH ID | Title | Status | Sprint | Classification | Depends On | BCE Artifacts Touched | Collision Surfaces |
 |---|---|---|---|---|---|---|---|
-| ENH-001 | Read-Only Postgres Role for FastAPI Runtime | IN SPRINT | SPRINT-001 | — | — | schema.sql · fastapi/main.py · docker-compose.yml | — |
+| ENH-001 | Read-Only Postgres Role for FastAPI Runtime | IN SPRINT | SPRINT-001 | INDEPENDENT | — | schema.sql · fastapi/main.py · docker-compose.yml | — |
 
 ---
 

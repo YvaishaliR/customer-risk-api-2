@@ -16,9 +16,7 @@
 
 | ENH ID | Title | Classification | Status |
 |---|---|---|---|
-| — | No enhancements assigned at initiation | — | — |
-
-*Table populated during pre-sprint as ENH briefs are signed off and Sprint Manifest is committed.*
+| ENH-001 | Read-Only Postgres Role for FastAPI Runtime | INDEPENDENT | IN SPRINT |
 
 ---
 
@@ -73,3 +71,6 @@
 | Date | Event | Detail |
 |---|---|---|
 | 2026-06-11 | Sprint initiated | SPRINT-001 opened. No ENH items at initiation. Harness check N/A — `verification/HARNESS.sh` not present. |
+| 2026-06-11 | ENH-001 brief signed off | Brief review gate (Prompt 1) passed in CD. ENH-001 status: IN SPRINT. |
+| 2026-06-11 | Sprint Manifest committed | Prompt 2 (Collision Surface Analysis) complete. ENH-001: INDEPENDENT. 0 collision findings. 2 watchpoints (W-001, W-002). |
+| 2026-06-11 | ENH-001_SPRINT_CONSTRAINTS.md distributed | Prompt 3 complete. Sprint Lead signed off. Phase 1 cleared for ENH-001. |

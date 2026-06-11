@@ -1,99 +1,39 @@
-# SPRINT-001_MANIFEST.md — Customer Risk API
+SPRINT-001_MANIFEST.md — ready to commit
 
-**Status: PENDING**
+System:          Customer Risk API
+Sprint:          SPRINT-001
+Sprint Lead:     Vaishalirao Yellur
+Date:            2026-06-11
+Enhancements:    ENH-001 only (ENH-005 deferred to future sprint)
 
-*This file is a placeholder. The Sprint Manifest is produced during pre-sprint (Prompt 2 — Collision Surface Analysis) after all Enhancement Briefs are signed off. Sprint Lead commits this file after adjudicating all collision surface findings.*
+CLASSIFICATION MAP
+------------------
+ENH-001  Read-Only Postgres Role  INDEPENDENT
 
----
+COLLISION SURFACE MAP
+---------------------
+Graph-derived findings:   0
+Prose-derived findings:   0
+Unresolved touch points:  0
 
-## Sprint Manifest Header
+WATCHPOINTS
+-----------
+W-001 (from Brief Advisory A-03): docker-compose.yml scope
+  unlock must be recorded in ENH-001_SCOPE.md Section 3
+  before build begins. Claude.md Section 3 lists
+  docker-compose.yml as out-of-scope without explicit task
+  instruction — task prompt for the infrastructure change
+  task must explicitly list it as in scope.
 
-| Field | Value |
-|---|---|
-| Sprint ID | SPRINT-001 |
-| Sprint Lead | Vaishalirao Yellur |
-| Status | PENDING — awaiting Enhancement Briefs and collision surface analysis |
-| Produced | — |
-| Committed | — |
+W-002 (from Brief Advisory A-02): GRANT ordering in
+  schema.sql must be confirmed in Phase 1 — tables must
+  be created before GRANT runs. Brief Section 8 notes
+  this; Phase 1 scoping should resolve it explicitly.
 
----
+SPRINT-MANDATORY DRIFT ITEMS: None
+  (HARNESS.sh absent — harness check skipped at CC
+  initiation; no DRIFT items produced)
 
-## Graph Availability
+SYNC POINT 1: Not applicable — no Foundation enhancements.
 
-| Artifact | Status |
-|---|---|
-| `discovery/SYSTEM_GRAPH.json` | — |
-| `discovery/DOMAIN_MODEL.json` | — |
-| `discovery/ID_REGISTRY.md` | — |
-
-*Populated by Prompt 2.*
-
----
-
-## Collision Surface Findings
-
-*(Populated by Prompt 2 — Collision Surface Analysis)*
-
-### Graph-Derived Findings
-
-| Detection | ENH Pair | Surface ID | Surface Name | Collision Type | Confidence | Sprint Lead Action |
-|---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — |
-
-### Prose-Derived Findings
-
-| Detection | ENH Pair | Surface | Collision Type | Confidence | Sprint Lead Action |
-|---|---|---|---|---|---|---|
-| — | — | — | — | — | — |
-
----
-
-## Enhancement Classifications
-
-*(Populated by Prompt 2 after Sprint Lead adjudication)*
-
-| ENH ID | Classification | Depends On | Rationale |
-|---|---|---|---|
-| — | — | — | — |
-
----
-
-## Dependency Graph
-
-*(Populated by Prompt 2)*
-
----
-
-## Chain Depth Validation
-
-| Result | Detail |
-|---|---|
-| — | — |
-
----
-
-## Foundation Loop Risk
-
-| Foundation ENH | Risk Level | Detail |
-|---|---|---|
-| — | — | — |
-
----
-
-## Watchpoints
-
-*(Phase 1 mandatory confirmation tasks — populated by Prompt 2)*
-
-| Watchpoint | Assigned Engineer | Phase 1 Confirmation Required |
-|---|---|---|
-| — | — | — |
-
----
-
-## Sprint Lead Adjudication Record
-
-*(Recorded after Prompt 2 — Sprint Lead accepts or rejects each finding)*
-
-| Finding | Sprint Lead Decision | Rationale | Date |
-|---|---|---|---|
-| — | — | — | — |
+CHAIN DEPTH: PASS
